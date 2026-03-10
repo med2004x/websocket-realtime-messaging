@@ -1,0 +1,7 @@
+graph TD
+    Client --> WS[WebSocket Handler]
+    WS --> Auth[Handshake Auth]
+    Auth --> Hub[Realtime Hub]
+    Hub --> Rooms[Tenant Channel Rooms]
+    Operator --> HTTP[HTTP Inspection Endpoints]
+    HTTP --> Hub

@@ -1,0 +1,1 @@
+ws://localhost:8077/ws?tenant_id=tenant-atlas&channel=ops&token=shared-demo-token

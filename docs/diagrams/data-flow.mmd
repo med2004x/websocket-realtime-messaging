@@ -1,0 +1,6 @@
+flowchart LR
+    Handshake --> Validate[Validate token]
+    Validate --> Register[Register room membership]
+    Register --> Receive[Receive message]
+    Receive --> Fanout[Fan out to room peers]
+    Fanout --> Inspect[Expose room counts]

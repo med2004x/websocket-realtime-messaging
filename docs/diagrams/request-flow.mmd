@@ -1,0 +1,8 @@
+sequenceDiagram
+    Client->>WS: GET /ws?tenant_id=...&channel=...&token=...
+    WS->>Auth: Validate shared token
+    Auth->>Hub: Register connection in room
+    Client->>Hub: Send JSON message
+    Hub-->>Peers: Fan out within same room
+    Operator->>HTTP: GET /channels
+    HTTP-->>Operator: active room counts
